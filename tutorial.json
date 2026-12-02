@@ -95,7 +95,7 @@
       "id": "lists",
       "title": "Blacklist and whitelist",
       "keys": "Ctrl+Shift+B / W",
-      "text": "Blacklist hides lines you never want to see (they are still saved in the log file). Whitelist shows only lines with one of its words.\n\nSelect text in the log and press Ctrl+Shift+B or Ctrl+Shift+W to add it.",
+      "text": "Blacklist hides lines you never want to see (they are still saved in the log file). Whitelist shows only lines with one of its words.\n\nSelect text in the log and press Ctrl+Shift+B or Ctrl+Shift+W to add it (for this port). Each rule - also highlights and issues - is for All ports or Only one port: click the button next to it to switch.",
       "gif": "media/tutorial/lists.gif"
     },
     {
