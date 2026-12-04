@@ -5,7 +5,7 @@
   "releases": [
     {
       "version": "2.0.0",
-      "date": "2026-11-18",
+      "date": "2026-12-04",
       "notes": [
         "First public release, for any embedded Linux device with a serial console - for Windows (a Linux version follows)",
         "One tab per device and an All devices tab; auto login as root (user changeable) with your saved passwords",
@@ -16,8 +16,10 @@
         "Help > Tutorial shows every feature; Help > Check for updates installs new versions; errors can be reported with one click"
       ],
       "download": {
-        "name": "LongRunTool_2.0.0.zip",
-        "url": "https://github.com/namtpham/long_run/releases/download/v2.0.0/LongRunTool_2.0.0.zip"
+        "name": "LongRunTool_2.0.0_261204_windows.zip",
+        "size": 35578274,
+        "sha256": "506864a3a3b2e453f622bbd64ff3fe6faf6680f890edb1bc5452232cffc4de11",
+        "url": "https://github.com/namtpham/long_run/releases/download/v2.0.0/LongRunTool_2.0.0_261204_windows.zip"
       }
     }
   ]
