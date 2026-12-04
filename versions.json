@@ -1,7 +1,7 @@
 {
   "app": "Long Run Tool",
   "latest": "2.0.0",
-  "releases_page": "https://github.com/namtpham/long_run/releases",
+  "releases_page": "https://github.com/namtpham/long-run-tool-app/releases",
   "releases": [
     {
       "version": "2.0.0",
@@ -19,7 +19,7 @@
         "name": "LongRunTool_2.0.0_261204_windows.zip",
         "size": 35578274,
         "sha256": "506864a3a3b2e453f622bbd64ff3fe6faf6680f890edb1bc5452232cffc4de11",
-        "url": "https://github.com/namtpham/long_run/releases/download/v2.0.0/LongRunTool_2.0.0_261204_windows.zip"
+        "url": "https://github.com/namtpham/long-run-tool-app/releases/download/v2.0.0/LongRunTool_2.0.0_261204_windows.zip"
       }
     }
   ]

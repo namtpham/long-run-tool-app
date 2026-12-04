@@ -10,11 +10,11 @@
 </p>
 
 <p align="center">
-  <a href="https://namtpham.github.io/long_run/"><b>Home page</b></a> ·
-  <a href="https://github.com/namtpham/long_run/releases/latest"><b>Download</b></a> ·
-  <a href="https://namtpham.github.io/long_run/#how">How to use</a> ·
-  <a href="https://namtpham.github.io/long_run/#whats-new">What's new</a> ·
-  <a href="https://namtpham.github.io/long_run/#feedback">Feedback</a> ·
+  <a href="https://namtpham.github.io/long-run-tool-app/"><b>Home page</b></a> ·
+  <a href="https://github.com/namtpham/long-run-tool-app/releases/latest"><b>Download</b></a> ·
+  <a href="https://namtpham.github.io/long-run-tool-app/#how">How to use</a> ·
+  <a href="https://namtpham.github.io/long-run-tool-app/#whats-new">What's new</a> ·
+  <a href="https://namtpham.github.io/long-run-tool-app/#feedback">Feedback</a> ·
   <a href="https://buymeacoffee.com/namtpham">Buy me a coffee</a>
 </p>
 
@@ -33,7 +33,7 @@ every session and watches the device while it runs - for hours or days, several 
 
 ## Get it
 
-1. Download it from the [latest release](https://github.com/namtpham/long_run/releases/latest):
+1. Download it from the [latest release](https://github.com/namtpham/long-run-tool-app/releases/latest):
    the `.zip` for Windows.
 2. Unpack it anywhere you can write to (not Program Files) and start `Long Run Tool.exe`.
 3. Click your device's port, then add its root password once (the yellow note above the log shows where).
@@ -42,8 +42,8 @@ Windows may say "Windows protected your PC" for a new app: click **More info > R
 
 ## Feedback
 
-Questions, ideas and bug reports: use the [form on the home page](https://namtpham.github.io/long_run/#feedback)
-(no account needed) or [open an issue](https://github.com/namtpham/long_run/issues/new).
+Questions, ideas and bug reports: use the [form on the home page](https://namtpham.github.io/long-run-tool-app/#feedback)
+(no account needed) or [open an issue](https://github.com/namtpham/long-run-tool-app/issues/new).
 
 ---
 
