@@ -4,7 +4,7 @@
       "id": "welcome",
       "title": "Getting started",
       "keys": "",
-      "text": "Connect the device's serial console (a USB-serial cable) and click its port under Available COM ports. The log starts at once and is saved in a new session folder (Session folder button).\n\nAdd the device's root password once (Setup > Terminal Log Viewer > Root login): the app then logs in by itself and measures memory and CPU, finds the model and IP and draws the live charts. Until a password is saved a yellow note above the log says so. Without it you still get the full log.\n\nNo device at hand? Help > Try with a simulated device connects a made-up one (DEMO1) that logs in by itself, so you can try everything.",
+      "text": "Connect the device's serial console (a USB-serial cable) and click its port under Available COM ports. The log starts at once and is saved in a new session folder (Session folder button).\n\nAdd the device's root password once (Setup > Terminal Log Viewer > Root login): the app then logs in by itself and measures memory and CPU, finds the model and IP and draws the live charts. Until a password is saved a yellow note above the log says so. Without it you still get the full log.",
       "gif": "media/tutorial/welcome.gif"
     },
     {
@@ -45,14 +45,14 @@
     {
       "id": "monitoring",
       "title": "Memory and CPU of every process",
-      "keys": "Ctrl+M",
+      "keys": "Ctrl+Shift+M",
       "text": "The right panel lists the free memory (MemAvailable) and the biggest processes with their memory and trend, and the total CPU with the busiest processes. Choose how often each is read (1 second to minutes) with the boxes above the tables.\n\nMonitoring > Polling sets, for each device, what is measured and hides processes below a share of memory or CPU. Right-click a table to stop polling memory or CPU, or to hide a table.",
       "gif": "media/tutorial/monitoring.gif"
     },
     {
       "id": "live_charts",
       "title": "Live charts",
-      "keys": "Ctrl+J",
+      "keys": "Ctrl+Shift+J",
       "text": "Free memory and total CPU over time, above the log. Hover to read a moment (the other chart follows); drag the bar under them to make them taller. Crashes, reboots and other events are marked with a triangle.\n\nThe ☰ menu adds processes as their own lines and sets the time window, from 10 minutes to 2 days. Right-click a chart to hide it.",
       "gif": "media/tutorial/live_charts.gif"
     },
@@ -94,8 +94,8 @@
     {
       "id": "lists",
       "title": "Blacklist and whitelist",
-      "keys": "Ctrl+Shift+B / W",
-      "text": "Blacklist hides lines you never want to see (they are still saved in the log file). Whitelist shows only lines with one of its words.\n\nSelect text in the log and press Ctrl+Shift+B or Ctrl+Shift+W to add it (for this port). Each rule - also highlights and issues - is for all ports or for the ports you tick: click the button next to it (orange: all ports, blue: this port is one of them, gray: not this port).",
+      "keys": "Alt+B / Alt+W",
+      "text": "Blacklist hides lines you never want to see (they are still saved in the log file). Whitelist shows only lines with one of its words.\n\nSelect text in the log and press Alt+B or Alt+W to add it (for this port). Each rule - also highlights and issues - is for all ports or for the ports you tick: click the button next to it (orange: all ports, blue: this port is one of them, gray: not this port).",
       "gif": "media/tutorial/lists.gif"
     },
     {
@@ -136,28 +136,28 @@
     {
       "id": "command_shortcuts",
       "title": "Command shortcuts",
-      "keys": "Ctrl+S",
+      "keys": "Ctrl+Shift+S",
       "text": "Save commands you type often under a short name (Setup > Command Shortcuts), then type the name in the command box and press Enter. After you type a long command the app offers to save it as one. A name that is also a Linux command (top, free, ...) is marked: it would hide that command. Tab completes names and file names; Up / Down goes through the history.",
       "gif": "media/tutorial/command_shortcuts.gif"
     },
     {
       "id": "shortcut_buttons",
       "title": "Shortcut buttons",
-      "keys": "Ctrl+B",
-      "text": "Buttons under the right panel open a web page, run a command, open a folder or start a program with one click. {ip}, {port}, {model} and {session} are filled in with the device's values, so one button works for every device.\n\nClick + (Ctrl+B) to add one; right-click a button to edit, move or delete it.",
+      "keys": "Ctrl+Shift+B",
+      "text": "Buttons under the right panel open a web page, run a command, open a folder or start a program with one click. {ip}, {port}, {model} and {session} are filled in with the device's values, so one button works for every device.\n\nClick + (Ctrl+Shift+B) to add one; right-click a button to edit, move or delete it.",
       "gif": "media/tutorial/shortcut_buttons.gif"
     },
     {
       "id": "test_cases",
       "title": "Test cases",
-      "keys": "Ctrl+K",
+      "keys": "Ctrl+Shift+K",
       "text": "Plan a long run as test cases (Monitoring > Test Cases): their names, how long each runs and how often, started now or at a set time. The bar above the log shows the running case; the charts show each case's span and averages.\n\nAt the end a report lists every case with its memory and CPU.",
       "gif": "media/tutorial/test_cases.gif"
     },
     {
       "id": "reports",
       "title": "Reports",
-      "keys": "Ctrl+Z",
+      "keys": "Alt+Z",
       "text": "Ending a session (Ctrl+E) writes report.html into the session folder: the device, the issues, reboots, crashes and leaks, memory and CPU summaries and the test cases.\n\nRight-click Session folder to zip the whole session, or only the log file, to send it.",
       "gif": "media/tutorial/reports.gif"
     },
