@@ -134,6 +134,13 @@
       "gif": "media/tutorial/pin.gif"
     },
     {
+      "id": "folder_path",
+      "title": "The current folder: click to go there",
+      "keys": "",
+      "text": "The folder the device's shell is in shows next to the command box, right after every cd. Click a folder in the path to go there: a list of what is in it opens above - folders first (click one to go on into it), then files, with the time each one was last changed and how many folders and files there are.\n\n▴ at the end opens the list of the current folder; Copy path copies the path and Refresh lists the folder again. After a click the list stays open a few seconds. Setup > Terminal Log Viewer > Folder path: whether a click in the path opens the list, how long it stays open, files and times, and the colors.",
+      "gif": "media/tutorial/folder_path.gif"
+    },
+    {
       "id": "command_shortcuts",
       "title": "Command shortcuts",
       "keys": "Ctrl+Shift+S",

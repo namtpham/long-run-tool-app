@@ -1,8 +1,28 @@
 {
   "app": "Long Run Tool",
-  "latest": "2.0.0",
+  "latest": "2.1.0",
   "releases_page": "https://github.com/namtpham/long-run-tool-app/releases",
   "releases": [
+    {
+      "version": "2.1.0",
+      "date": "2026-12-14",
+      "notes": [
+        "The current folder next to the command box, right after every cd: click a folder in the path to go there",
+        "A list of what is in a folder opens above it - folders, files and when each one changed, how many there are - click on to go deeper; Copy path and Refresh",
+        "Better Tab completion: commands and file names, Shift+Tab goes back, hidden files and ~; its listing never shows in the log",
+        "Keyboard shortcuts can be changed (Help > App Shortcuts); live chart processes are chosen per device",
+        "Edit button for Highlights, Issues, Blacklist and Whitelist rules",
+        "Detected issues show the text of the log, not the rule; no duplicates in All devices",
+        "Ctrl+Home / Ctrl+End scroll the log from the command, filter and search boxes too",
+        "A device's model and IP show in every tab's port list at once; a new device's IP is found sooner"
+      ],
+      "download": {
+        "name": "LongRunTool_2.1.0_261214_windows.zip",
+        "size": 35630264,
+        "sha256": "a11f7acf384879cfa2ce520237cf857fb371c35023537bf258776cd166d0d0d3",
+        "url": "https://github.com/namtpham/long-run-tool-app/releases/download/v2.1.0/LongRunTool_2.1.0_261214_windows.zip"
+      }
+    },
     {
       "version": "2.0.0",
       "date": "2026-12-04",
