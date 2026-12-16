@@ -1,8 +1,29 @@
 {
   "app": "Long Run Tool",
-  "latest": "2.1.0",
+  "latest": "2.1.1",
   "releases_page": "https://github.com/namtpham/long-run-tool-app/releases",
   "releases": [
+    {
+      "version": "2.1.1",
+      "date": "2026-12-16",
+      "notes": [
+        "Click a file in the folder list: Show, first or last lines, Follow (tail -f) in a File viewer with a tab per file; also Insert path, Copy path / name and Delete",
+        "Works on devices without tail, wc or tr; a big or binary file asks first, and so does cat of one typed in the command box",
+        "Favorite folders at the top of the folder list: right-click a folder to add or remove it",
+        "Folder list: sort by name, date or size, file sizes, \"..\" stays at the top while you scroll",
+        "Dates of files in UTC, in this PC's time zone or in the device's (Terminal Setup > Dates in); the Dates button switches",
+        "Terminal Setup in two columns, with the folder list and file viewer settings on the right",
+        "Fixed: \"No answer from the device\" in the folder list while memory / CPU were polled",
+        "Fixed: words added to the blacklist from a second device's log were not added",
+        "Auto-reconnect shows a turning spinner over the log instead of a line every second"
+      ],
+      "download": {
+        "name": "LongRunTool_2.1.1_261216_windows.zip",
+        "size": 35692027,
+        "sha256": "6374193587813b11a0b79c8084cc72a3714f182ae08a93bf9fe5cc369ee5023e",
+        "url": "https://github.com/namtpham/long-run-tool-app/releases/download/v2.1.1/LongRunTool_2.1.1_261216_windows.zip"
+      }
+    },
     {
       "version": "2.1.0",
       "date": "2026-12-14",
