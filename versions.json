@@ -1,8 +1,28 @@
 {
   "app": "Long Run Tool",
-  "latest": "2.1.1",
+  "latest": "2.1.2",
   "releases_page": "https://github.com/namtpham/long-run-tool-app/releases",
   "releases": [
+    {
+      "version": "2.1.2",
+      "date": "2026-12-18",
+      "notes": [
+        "Favorite folders are the same for every port (the ones you have are kept)",
+        "File viewer: the colors and highlights of the log; lines come in faster and it answers before the app's memory / CPU polls",
+        "Text drawn with spaces (banners, ASCII art) keeps its spacing in the log and the file viewer",
+        "A port with no device on it (only the cable, or the device is off) is said once and stays open, instead of being reopened again and again",
+        "A port opened or closed in one tab shows at once in the port list of the other tabs",
+        "Closing the last tab leaves the window open with an empty tab",
+        "Fixed: a tail -F typed in the command box stopped after cd or the app's own commands",
+        "Tutorial: a new topic on files (show, follow, favorite folders); all animations recorded again"
+      ],
+      "download": {
+        "name": "LongRunTool_2.1.2_261218_windows.zip",
+        "size": 0,
+        "sha256": "PENDING_SHA256",
+        "url": "https://github.com/namtpham/long-run-tool-app/releases/download/v2.1.2/LongRunTool_2.1.2_261218_windows.zip"
+      }
+    },
     {
       "version": "2.1.1",
       "date": "2026-12-16",

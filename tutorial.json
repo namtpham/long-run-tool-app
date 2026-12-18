@@ -137,8 +137,15 @@
       "id": "folder_path",
       "title": "The current folder: click to go there",
       "keys": "",
-      "text": "The folder the device's shell is in shows next to the command box, right after every cd. Click a folder in the path to go there: a list of what is in it opens above - folders first (click one to go on into it), then files, with the time each one was last changed and how many folders and files there are.\n\n▴ at the end opens the list of the current folder; Copy path copies the path and Refresh lists the folder again. After a click the list stays open a few seconds. Setup > Terminal Log Viewer > Folder path: whether a click in the path opens the list, how long it stays open, files and times, and the colors.",
+      "text": "The folder the device's shell is in shows next to the command box, right after every cd. Click a folder in the path to go there: a list of what is in it opens above - folders first (click one to go on into it), then files, with their size and the time each one was last changed. Name, Date and Size sort the list (a second click turns the order around); \"..\" stays at the top while you scroll.\n\n▴ at the end opens the list of the current folder; Copy path copies the path and Refresh lists the folder again. The Dates button shows the times in UTC or in the time zone chosen in Setup > Terminal Log Viewer > Dates in. There you also set whether a click in the path opens the list, how long it stays open, files, sizes, dates and the colors.",
       "gif": "media/tutorial/folder_path.gif"
+    },
+    {
+      "id": "file_viewer",
+      "title": "Files: show, follow, favorite folders",
+      "keys": "",
+      "text": "Click a file in the folder list: Show (the whole file), the first or last lines, or Follow - new lines come as the device writes them (tail -f, in the background: the log and the command box stay free). It opens in the File viewer, a tab per file, with the colors and highlights of the log; Stop ends a Follow, Copy all and Save keep what is shown. Works on devices without tail, wc or tr. A big or binary file asks first, and so does cat of one typed in the command box.\n\nThe same menu inserts or copies the path, copies the name or deletes the file. Right-click a folder to add it to your favorites: they stay at the top of the list, the same for every port.",
+      "gif": "media/tutorial/file_viewer.gif"
     },
     {
       "id": "command_shortcuts",
