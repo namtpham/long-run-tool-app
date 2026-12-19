@@ -18,8 +18,8 @@
       ],
       "download": {
         "name": "LongRunTool_2.1.2_261218_windows.zip",
-        "size": 0,
-        "sha256": "PENDING_SHA256",
+        "size": 35769150,
+        "sha256": "738d75eaad919f1b1fdadb2d9448665a0d82c0e81d152d19acef90ec4889ca57",
         "url": "https://github.com/namtpham/long-run-tool-app/releases/download/v2.1.2/LongRunTool_2.1.2_261218_windows.zip"
       }
     },
