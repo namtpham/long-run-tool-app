@@ -1,8 +1,27 @@
 {
   "app": "Long Run Tool",
-  "latest": "2.1.2",
+  "latest": "2.1.3",
   "releases_page": "https://github.com/namtpham/long-run-tool-app/releases",
   "releases": [
+    {
+      "version": "2.1.3",
+      "date": "2026-12-23",
+      "notes": [
+        "The time of a log line is when it starts arriving, like Tera Term and MobaXterm (a line printed in parts gets the time it began), the same in the log, the session file and the web / TCP viewers",
+        "Timestamp type (Terminal Setup): local time, UTC, or the time since the session started - in the log and the web / TCP viewers; log files keep the local date and time",
+        "Root login: a password you add in Terminal Setup is tried first while the device is not logged in, and auto login resumes at once",
+        "Root login works on devices that take long (10-25 s) to answer a wrong password: nothing is typed until the device answered, and the next password is tried",
+        "Clicking the port of a device that is not logged in starts auto login over with all saved passwords",
+        "Fixed: on such a slow device the wrong password could be remembered as the one that worked on the port",
+        "Fixed: pieces of the app's own commands (like ho '---#) showed in the log on some devices"
+      ],
+      "download": {
+        "name": "LongRunTool_2.1.3_261223_windows.zip",
+        "size": 35771506,
+        "sha256": "159eba419b70c8211f3126cb939c0bb1babe2ecc6524f6f94036912f588319dd",
+        "url": "https://github.com/namtpham/long-run-tool-app/releases/download/v2.1.3/LongRunTool_2.1.3_261223_windows.zip"
+      }
+    },
     {
       "version": "2.1.2",
       "date": "2026-12-18",
